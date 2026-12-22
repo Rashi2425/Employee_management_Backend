@@ -17,7 +17,15 @@ import org.springframework.web.bind.annotation.RestController;
 import codingwallah.demo.model.Employee;
 import codingwallah.demo.service.EmployeeService;
 
-@CrossOrigin(origins = "http://localhost:5173")
+//@CrossOrigin(origins = "http://localhost:5173")
+
+
+
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://employeemanagementfrontview.vercel.app"
+})
+
 @RestController
 @RequestMapping("/employees")
 public class EmployeeController {
